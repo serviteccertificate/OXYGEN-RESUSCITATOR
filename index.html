@@ -76,9 +76,10 @@
     box-sizing:border-box;min-height:6.4mm;}
   #rows td input:focus{background:#fff7cc;outline:1px solid #2563eb;}
   /* REMARKS: ช่องหลายบรรทัด ตัดคำอัตโนมัติ ขยายความสูงตามข้อความ */
-  #rows td.rmkcell{vertical-align:top;}
+  #rows td{vertical-align:middle;}
+  #rows td input{text-align:center;}
   #rows td textarea.rmk{display:block;border:0;border-radius:0;background:transparent;font-size:10.5px;
-    padding:2px 4px;box-sizing:border-box;min-height:6.4mm;line-height:1.3;text-align:left;
+    padding:3px 4px;box-sizing:border-box;min-height:0;line-height:1.3;text-align:center;
     resize:none;overflow:hidden;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;}
   #rows td textarea.rmk:focus{background:#fff7cc;outline:1px solid #2563eb;}
   #rows td.no{width:26px;font-weight:bold;text-align:center;background:#f1f5f9;}
@@ -704,7 +705,7 @@
 '.formcode{font-size:9px;color:#333;}'+
 '.footrow{display:flex;justify-content:space-between;align-items:flex-end;margin-top:6px;}'+
 'tr.xhdr{display:none;}'+
-'td.rmk{text-align:left;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;line-height:1.25;}'+
+'td.rmk{text-align:center;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;line-height:1.25;}'+
 '@media print{'+
   '.no-print{display:none!important;}body{background:#fff;}.sheet{box-shadow:none;margin:0;width:auto;min-height:auto;}'+
   '@page{size:A4 portrait;margin:7mm;}'+
